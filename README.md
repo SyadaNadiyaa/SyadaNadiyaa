@@ -28,7 +28,7 @@ designed to simplify medical record management.
 
 ## 🔗 Connect With Me
 
-- LinkedIn: [Sehreen Tariq](https://www.linkedin.com/in/sahreen-tariq-b22b0643b/)
+- LinkedIn: [Syada Nadiya](www.linkedin.com/in/syada-nadiya-895539423)
 
 ---
 
